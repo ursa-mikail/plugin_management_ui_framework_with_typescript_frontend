@@ -1,0 +1,45 @@
+{
+  "name": "CSV Analyzer",
+  "version": "2.1.0",
+  "description": "Parse and summarize any CSV file — row count, column names, delimiter detection, first 5 rows preview",
+  "author": "ITE Team",
+  "category": "Data",
+  "icon": "📊",
+  "tags": [
+    "csv",
+    "data",
+    "analysis",
+    "file"
+  ],
+  "command": "sh run.sh",
+  "inputs": [
+    {
+      "name": "file_path",
+      "type": "file",
+      "description": "Path to the CSV file inside the container",
+      "required": true,
+      "default": "/output/sample.csv",
+      "placeholder": "/output/my-data.csv"
+    },
+    {
+      "name": "delimiter",
+      "type": "select",
+      "description": "Field delimiter character",
+      "required": false,
+      "default": ",",
+      "options": [
+        ",",
+        ";",
+        "|",
+        "\\t"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "report",
+      "type": "file",
+      "description": "Analysis report (text)"
+    }
+  ]
+}

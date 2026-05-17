@@ -1,0 +1,31 @@
+{
+  "name": "Text Transformer",
+  "version": "1.3.0",
+  "description": "Transform text: uppercase, lowercase, reverse, word count, line count, trim",
+  "author": "ITE Team",
+  "category": "Text",
+  "icon": "✏️",
+  "tags": ["text", "transform", "string", "utility"],
+  "command": "sh run.sh",
+  "inputs": [
+    {
+      "name": "input_text",
+      "type": "string",
+      "description": "Text to transform",
+      "required": true,
+      "default": "Hello World! This is ITE Framework.",
+      "placeholder": "Enter any text here…"
+    },
+    {
+      "name": "operation",
+      "type": "select",
+      "description": "Transformation to apply",
+      "required": true,
+      "default": "uppercase",
+      "options": ["uppercase", "lowercase", "reverse", "word_count", "line_count", "trim"]
+    }
+  ],
+  "outputs": [
+    { "name": "result", "type": "string", "description": "Transformed text output" }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "crawled_at": "2026-05-17T01:35:36.074498Z",
+    "base_url": "https://example.com",
+    "total_urls": 1,
+    "pages_crawled": 1,
+    "broken_count": 0,
+    "slow_count": 0,
+    "no_title_count": 0,
+    "no_description_count": 1,
+    "avg_response_ms": 182
+  },
+  "pages": [
+    {
+      "url": "https://example.com",
+      "status": 200,
+      "response_ms": 182,
+      "error": null,
+      "title": "Example Domain",
+      "description": "",
+      "h1": "Example Domain",
+      "links_found": 0,
+      "is_broken": false,
+      "is_redirect": false
+    }
+  ],
+  "broken": [],
+  "slow_pages": [],
+  "seo_issues": {
+    "missing_title": [],
+    "missing_description": [
+      {
+        "url": "https://example.com",
+        "status": 200,
+        "response_ms": 182,
+        "error": null,
+        "title": "Example Domain",
+        "description": "",
+        "h1": "Example Domain",
+        "links_found": 0,
+        "is_broken": false,
+        "is_redirect": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Base64 Tool",
+  "version": "1.0.0",
+  "description": "Encode text to Base64 or decode Base64 back to plain text",
+  "author": "ITE Team",
+  "category": "Utility",
+  "icon": "🔐",
+  "tags": ["base64", "encode", "decode", "utility"],
+  "command": "sh run.sh",
+  "inputs": [
+    {
+      "name": "input_text",
+      "type": "string",
+      "description": "Text to encode, or Base64 string to decode",
+      "required": true,
+      "default": "Hello, ITE Framework!",
+      "placeholder": "Text to encode or Base64 to decode"
+    },
+    {
+      "name": "operation",
+      "type": "select",
+      "description": "Encode to Base64 or decode from Base64",
+      "required": true,
+      "default": "encode",
+      "options": ["encode", "decode"]
+    }
+  ],
+  "outputs": [
+    { "name": "result", "type": "string", "description": "Encoded or decoded result" }
+  ]
+}

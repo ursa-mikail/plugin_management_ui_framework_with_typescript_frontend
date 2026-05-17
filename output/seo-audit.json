@@ -1,0 +1,55 @@
+{
+  "audited_at": "2026-05-17T01:35:40.193473Z",
+  "source_file": "/output/crawl-results.json",
+  "base_url": "https://example.com",
+  "mode": "strict",
+  "overall": {
+    "score": 80,
+    "grade": "B",
+    "pages_audited": 1,
+    "broken_pages": 0,
+    "total_issues": 1,
+    "critical_count": 1,
+    "warning_count": 0,
+    "info_count": 0,
+    "avg_response_ms": 182
+  },
+  "top_issues": [
+    {
+      "rule": "missing-description",
+      "count": 1
+    }
+  ],
+  "worst_pages": [
+    {
+      "url": "https://example.com",
+      "score": 80,
+      "title": "Example Domain",
+      "ms": 182
+    }
+  ],
+  "best_pages": [
+    {
+      "url": "https://example.com",
+      "score": 80,
+      "title": "Example Domain",
+      "ms": 182
+    }
+  ],
+  "all_issues": [
+    {
+      "url": "https://example.com",
+      "severity": "critical",
+      "rule": "missing-description",
+      "detail": "No meta description"
+    }
+  ],
+  "page_scores": [
+    {
+      "url": "https://example.com",
+      "score": 80,
+      "title": "Example Domain",
+      "ms": 182
+    }
+  ]
+}

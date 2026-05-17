@@ -1,0 +1,51 @@
+{
+  "name": "🕷 Link Crawler",
+  "version": "1.0.0",
+  "description": "STEP 1 of 3 — Crawls a website, finds every internal link, checks each one for broken status (4xx/5xx). Outputs a JSON file. Pipe its output into the SEO Auditor next.",
+  "author": "ITE Real Plugins",
+  "category": "Web Audit",
+  "icon": "🕷",
+  "tags": [
+    "crawler",
+    "links",
+    "broken",
+    "http",
+    "seo",
+    "audit",
+    "step1"
+  ],
+  "command": "python3 run.py",
+  "inputs": [
+    {
+      "name": "base_url",
+      "type": "string",
+      "description": "Website to crawl",
+      "required": true,
+      "default": "https://example.com",
+      "placeholder": "https://yoursite.com"
+    },
+    {
+      "name": "max_pages",
+      "type": "number",
+      "description": "Max pages to crawl (keep low for big sites)",
+      "required": false,
+      "default": "10",
+      "placeholder": "10"
+    },
+    {
+      "name": "output_file",
+      "type": "string",
+      "description": "Where to save results JSON",
+      "required": true,
+      "default": "/output/crawl-results.json",
+      "placeholder": "/output/crawl-results.json"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "crawl_json",
+      "type": "file",
+      "description": "JSON with all URLs and status codes → feed into SEO Auditor"
+    }
+  ]
+}

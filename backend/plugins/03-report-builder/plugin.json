@@ -1,0 +1,50 @@
+{
+  "name": "📄 Report Builder",
+  "version": "1.0.0",
+  "description": "STEP 3 of 3 — Turns the SEO audit JSON into a ready-to-share Markdown report with grade, broken links table, fix recommendations, and executive summary.",
+  "author": "ITE Real Plugins",
+  "category": "Web Audit",
+  "icon": "📄",
+  "tags": [
+    "report",
+    "markdown",
+    "seo",
+    "summary",
+    "export",
+    "step3"
+  ],
+  "command": "python3 run.py",
+  "inputs": [
+    {
+      "name": "audit_file",
+      "type": "file",
+      "description": "JSON file output by the SEO Auditor",
+      "required": true,
+      "default": "/output/seo-audit.json",
+      "placeholder": "/output/seo-audit.json"
+    },
+    {
+      "name": "report_file",
+      "type": "string",
+      "description": "Where to save the final Markdown report",
+      "required": true,
+      "default": "/output/seo-report.md",
+      "placeholder": "/output/seo-report.md"
+    },
+    {
+      "name": "site_name",
+      "type": "string",
+      "description": "Human-friendly name for the report header",
+      "required": false,
+      "default": "My Website",
+      "placeholder": "Acme Corp"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "report_md",
+      "type": "file",
+      "description": "Finished Markdown report — open in VS Code, Obsidian, or any viewer"
+    }
+  ]
+}

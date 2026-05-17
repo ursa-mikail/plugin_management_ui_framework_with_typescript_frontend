@@ -1,0 +1,31 @@
+{
+  "name": "File Stats",
+  "version": "1.1.0",
+  "description": "Inspect any file: size, line count, word count, permissions, checksum",
+  "author": "ITE Team",
+  "category": "Files",
+  "icon": "📂",
+  "tags": ["file", "stats", "inspect", "checksum", "size"],
+  "command": "sh run.sh",
+  "inputs": [
+    {
+      "name": "file_path",
+      "type": "file",
+      "description": "Full path to the file to inspect",
+      "required": true,
+      "default": "/etc/os-release",
+      "placeholder": "/tmp/my-file.txt"
+    },
+    {
+      "name": "show_checksum",
+      "type": "select",
+      "description": "Include MD5/SHA256 checksum?",
+      "required": false,
+      "default": "no",
+      "options": ["yes", "no"]
+    }
+  ],
+  "outputs": [
+    { "name": "report", "type": "string", "description": "File inspection report" }
+  ]
+}

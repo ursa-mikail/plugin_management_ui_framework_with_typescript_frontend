@@ -1,0 +1,39 @@
+{
+  "name": "URL Fetcher",
+  "version": "1.2.0",
+  "description": "Fetch any URL — inspect status, headers, or body. Great for API testing.",
+  "author": "ITE Team",
+  "category": "Network",
+  "icon": "🌐",
+  "tags": ["http", "curl", "fetch", "url", "network", "api"],
+  "command": "sh run.sh",
+  "inputs": [
+    {
+      "name": "url",
+      "type": "string",
+      "description": "Full URL to fetch",
+      "required": true,
+      "default": "https://httpbin.org/get",
+      "placeholder": "https://api.example.com/endpoint"
+    },
+    {
+      "name": "mode",
+      "type": "select",
+      "description": "What part of the response to show",
+      "required": true,
+      "default": "status",
+      "options": ["headers", "body", "status", "full"]
+    },
+    {
+      "name": "method",
+      "type": "select",
+      "description": "HTTP method",
+      "required": false,
+      "default": "GET",
+      "options": ["GET", "POST", "HEAD"]
+    }
+  ],
+  "outputs": [
+    { "name": "response", "type": "string", "description": "HTTP response data" }
+  ]
+}

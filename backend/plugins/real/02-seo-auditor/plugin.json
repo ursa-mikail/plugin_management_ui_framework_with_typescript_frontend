@@ -1,0 +1,54 @@
+{
+  "name": "🔍 SEO Auditor",
+  "version": "1.0.0",
+  "description": "STEP 2 of 3 — Reads the crawler JSON and runs a deep SEO audit: titles, descriptions, H1s, duplicate pages, slow pages, and overall health grade A–F.",
+  "author": "ITE Real Plugins",
+  "category": "Web Audit",
+  "icon": "🔍",
+  "tags": [
+    "seo",
+    "audit",
+    "meta",
+    "titles",
+    "score",
+    "grade",
+    "step2"
+  ],
+  "command": "python3 run.py",
+  "inputs": [
+    {
+      "name": "crawl_file",
+      "type": "file",
+      "description": "JSON file output by the Link Crawler",
+      "required": true,
+      "default": "/output/crawl-results.json",
+      "placeholder": "/output/crawl-results.json"
+    },
+    {
+      "name": "output_file",
+      "type": "string",
+      "description": "Where to save audit JSON",
+      "required": true,
+      "default": "/output/seo-audit.json",
+      "placeholder": "/output/seo-audit.json"
+    },
+    {
+      "name": "strict_mode",
+      "type": "select",
+      "description": "Strict penalises minor issues; Relaxed flags only critical ones",
+      "required": false,
+      "default": "strict",
+      "options": [
+        "strict",
+        "relaxed"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "audit_json",
+      "type": "file",
+      "description": "SEO audit JSON → feed into Report Builder"
+    }
+  ]
+}

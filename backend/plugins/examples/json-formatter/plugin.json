@@ -1,0 +1,31 @@
+{
+  "name": "JSON Formatter",
+  "version": "1.0.0",
+  "description": "Pretty-print, minify, validate JSON, or list all keys",
+  "author": "ITE Team",
+  "category": "Data",
+  "icon": "📋",
+  "tags": ["json", "format", "lint", "pretty", "minify"],
+  "command": "sh run.sh",
+  "inputs": [
+    {
+      "name": "json_input",
+      "type": "string",
+      "description": "Raw JSON string to process",
+      "required": true,
+      "default": "{\"name\": \"ITE\", \"version\": 1, \"plugins\": [\"hello\", \"crawler\", \"auditor\"]}",
+      "placeholder": "{\"key\": \"value\"}"
+    },
+    {
+      "name": "mode",
+      "type": "select",
+      "description": "What to do with the JSON",
+      "required": true,
+      "default": "pretty",
+      "options": ["pretty", "minify", "validate", "keys"]
+    }
+  ],
+  "outputs": [
+    { "name": "result", "type": "string", "description": "Formatted JSON or validation result" }
+  ]
+}
